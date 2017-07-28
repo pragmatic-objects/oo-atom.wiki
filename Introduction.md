@@ -1,5 +1,4 @@
-OO-atom project is a research on a new experimental way of writing code in Java. The root concept of the project is Java Atom. TODO: place link to what Atom is about. 
-
+OO-atom project is a research on a new experimental way of writing code in Java. The root concept of the project is Java Atom.
 
 
 
