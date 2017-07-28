@@ -8,18 +8,19 @@ Atom is a Java class, which follows the set of rules, provided below:
 - [ ] Static methods are prohibited in atoms. Exception from the rule are Java Enumerations, synthetic methods, and other cases, when Java compiler generates static methods implicitly.
 - [ ] Atoms cannot be abstract classes
 
+Additional requirements are set for Atom's constructors. The first rule for Atom constructors is:
+- [ ] No logic is allowed in Atom constructors. No method calls, no operators, no validations and exceptions throwing, only referencing arguments, initializing fields, and delegating to another Atom constructors.
+
+Atom constructors are divided to primary and supplementary.
+- [ ] Primary constructors are constructors, which do Atom fields initialization.
+- [ ] Supplementary constructors are constructors, which delegate to another constructors, located either in this class, or in parent.
+
 It is allowed to extend Atom classes. But implementation inheritance is strictly prohibited in Atoms concept, that's why classes, inherited from Atoms, must follow this set of requirements:
 - [ ] No new fields declaration
 - [ ] No new methods declaration
 - [ ] No overrides or new interface implementation
 - [ ] The only things which are allowed are supplementary constructors
-
-Additional requirements are set for Atom constructors. The first rule about Atom constructors is:
-- [ ] No logic is allowed in Atom constructors. No method calls, no operators, only referencing arguments, initializing fields, and delegating to another Atom constructors.
-
-Atom constructors are divided to primary and supplementary.
-- [ ] Primary constructors are constructors, which do Atom fields initialization.
-- [ ] Supplementary constructors are constructors, which delegate to another constructors, located either in this class, or in parent.
+A class which extends Atom and follows the rules above is named Atom Alias. TODO: provide a link to a separate page, which discusses benefits of such approach
 
 
 
