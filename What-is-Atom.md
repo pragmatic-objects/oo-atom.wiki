@@ -10,9 +10,10 @@ Atom is a Java class, which follows the set of rules, provided below:
 - [ ] Static methods are prohibited in atoms. Exception from the rule are Java Enumerations and other cases, when Java compiler generates static methods implicitly.
 - [ ] Atoms cannot be abstract classes
 
-Atom classes may be extended. But the classes, inherited from Atoms, must follow this set of requirements:
+It is allowed to extend Atom classes. But Implementation inheritance is strictly prohibited in Atoms concept, that's why classes, inherited from Atoms, must follow this set of requirements:
 - [ ] No new fields declaration
 - [ ] No new methods declaration
 - [ ] No overrides or new interface implementation
-- [ ] The only things which are allowed are new secondary constructors, delegating to either this, or super constructors.
+- [ ] The only things which are allowed are new constructors, delegating to either this, or super constructors.
+- [ ] Like for Atoms, no logic is allowed in constructors.
 
