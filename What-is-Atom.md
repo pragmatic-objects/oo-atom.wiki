@@ -22,6 +22,9 @@ It is allowed to extend Atom classes. But implementation inheritance is strictly
 - [ ] The only things which are allowed are supplementary constructors
 A class which extends Atom and follows the rules above is named Atom Alias. TODO: provide a link to a separate page, which discusses benefits of such approach
 
+Atoms define a set of requirements on equality. The main rule is:
+- [ ] Two atoms are equal, if (and only if) they are instance of the same class and their fields are equal.
+- [ ] A field of two Atoms is compared by `equals` method if it references Atoms.
+- [ ] A field of two Atoms is compared by reference (`==`) if it references non-Atom Java objects.
 
-
-
+OO-Atom project generates `equals`/`hashCode` methods implicitly for Atom-compliant classes.
