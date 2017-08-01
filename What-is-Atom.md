@@ -20,6 +20,7 @@ It is allowed to extend Atom classes. But implementation inheritance is strictly
 - [ ] No new methods declaration
 - [ ] No overrides or new interface implementation
 - [ ] The only things which are allowed are supplementary constructors
+
 A class which extends Atom and follows the rules above is named Atom Alias. TODO: provide a link to a separate page, which discusses benefits of such approach
 
 Atoms define a set of requirements on equality. The main rule is:
