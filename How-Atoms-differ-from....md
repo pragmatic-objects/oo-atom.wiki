@@ -8,7 +8,16 @@ Difference is the same as for JavaBeans. DTOs are just naked data, while Atom re
 TODO
 
 ## [Elegant Objects](http://www.yegor256.com/tag/oop.html)
-TODO
+Atoms derived very much from Elegant Objects, but there are some significant conceptual differences.
+
+First, Elegant Objects are supposed to be either final or abstract ("Elegant Objects" vol. 1, section 4.3). This restriction comes from intention to eliminate implementation inheritance as a kind. While the purpose is fine per-se, restriction to make non-final classes introduces two problems with supplementary constructors:
+
+- Because class can't be non-final, the only suitable place to put supplementary constructor in is the class itself. This leads to uncontrollably growing number of constructors in one class in cases, when there are plenty of ways to instantiate an object.
+- Client code may sometimes introduce new way to instantiate an object. But since the class of the object may be only final, there is no way to declare new constructors. This leads to code duplication.
+
+Alternate way out of this may be to give client code an ability to define new ways of creating an object. Define new constructors. With this idea in mind, Atom aliases were introduced. They allow to distribute and maintain constructors in more flexible way and at the same time keep implementation inheritance not possible.
+
+TODO: describe more
 
 ## [Type classes](https://en.wikipedia.org/wiki/Type_class)
 TODO
