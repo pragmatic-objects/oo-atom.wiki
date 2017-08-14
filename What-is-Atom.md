@@ -12,7 +12,7 @@ Additional requirements are set for Atom's constructors. The first rule for Atom
 - [ ] No logic is allowed in Atom constructors. No method calls, no operators, no validations and exceptions throwing, only referencing arguments, initializing fields, and delegating to another Atom constructors.
 
 Atom constructors are divided to primary and supplementary.
-- [ ] Primary constructors are constructors, which do Atom fields initialization.
+- [ ] Primary constructors are constructors, which do Atom fields initialization. There can be only one primary constructor per Atom. Atom aliases doesn't have a primary constructor.
 - [ ] Supplementary constructors are constructors, which delegate to another constructors, located either in this class, or in parent.
 
 It is allowed to extend Atom classes. But implementation inheritance is strictly prohibited in Atoms concept, that's why classes, inherited from Atoms, must follow this set of requirements:
@@ -21,11 +21,12 @@ It is allowed to extend Atom classes. But implementation inheritance is strictly
 - [ ] No overrides or new interface implementation
 - [ ] The only things which are allowed are supplementary constructors
 
-A class which extends Atom and follows the rules above is named Atom Alias. TODO: provide a link to a separate page, which discusses benefits of such approach
+A class which extends Atom and follows the rules above is named *Atom alias*. TODO: provide a link to a separate page, which discusses benefits of such approach
 
-Atoms define a set of requirements on equality. The main rule is:
-- [ ] Two atoms are equal, if (and only if) they are instance of the same class and their fields are equal.
-- [ ] A field of two Atoms is compared by `equals` method if it references Atoms.
-- [ ] A field of two Atoms is compared by reference (`==`) if it references non-Atom Java objects.
+Atoms define a set of requirements on equality. The rules are:
+- [ ] Two atoms are equal, if and only if they are instance of the same class and their fields are equal.
+- [ ] A field of two Atoms is compared by `equals` method
+- [ ] Atom aliases always must delegate calling `equals` and `hashCode` methods to super class.
 
 OO-Atom project generates `equals`/`hashCode` methods implicitly for Atom-compliant classes.
+
