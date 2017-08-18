@@ -22,6 +22,6 @@
     </parent>
 ```
 
-After that, Maven will track and treat all classes as [Atom compliant](https://github.com/project-avral/oo-atom/wiki/What-is-Atom). If some of the classes don't fit the requirements, the build will fail.
+After that, Maven will track and treat all classes in your project as [Atom compliant](https://github.com/project-avral/oo-atom/wiki/What-is-Atom). If some of the classes don't fit the requirements, the build will fail.
 
 TODO: add more information on alternate ways of integration and configuration
