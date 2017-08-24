@@ -5,6 +5,7 @@ JavaBeans and Atoms serve the different purpose. While JavaBeans is about holdin
 Difference is the same as for JavaBeans. DTOs are just naked data, while Atom represents a behavior.
 
 ## [Plain Old Java Objects](https://en.wikipedia.org/wiki/Plain_old_Java_object)
+According to Wikipedia, POJO is a class which is not bound to prespecified requirements. In this context, Atoms are very common to POJOs - they never introduce dependencies on some API or container. All you need to run an Atom is Java SE. However, strictly speacking, there are some dependencies:
 TODO
 
 ## [Elegant Objects](http://www.yegor256.com/tag/oop.html)
