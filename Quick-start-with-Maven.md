@@ -18,7 +18,7 @@
     <parent>
         <groupId>oo</groupId>
         <artifactId>atom-starter</artifactId>
-        <version>0.0.5</version>
+        <version>x.y.z</version>
     </parent>
 ```
 
