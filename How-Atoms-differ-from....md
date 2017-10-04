@@ -10,7 +10,8 @@ First, according to "Elegant Objects", classes are supposed to be either final o
 
 Alternate way out of this may be to give client code an ability to define new ways of creating an object. Define new constructors. With this idea in mind, Atom aliases were introduced. They allow to distribute and maintain constructors in more flexible way and at the same time keep implementation inheritance not possible.
 
-TODO: describe the rest of the differences
+TODO: difference 2: dealing with equals/hashCode
+TODO: difference 3: dealing with exceptions
 
 ## [Data Transfer Objects](https://en.wikipedia.org/wiki/Data_transfer_object)
 Difference is the same as for JavaBeans. DTOs are just naked data, while Atom represents a behavior.
