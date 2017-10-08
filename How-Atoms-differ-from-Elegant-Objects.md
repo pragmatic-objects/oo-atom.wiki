@@ -1,4 +1,4 @@
-## [Elegant Objects](http://www.yegor256.com/tag/oop.html)
+
 Atoms derived very much from Elegant Objects. However, the purpose of the OO-atom project is a bit different. While Elegant Objects raise problems of today's OOP *design* and proposes practical recommendations for solving them, OO-atom looks at the same problems from *Java bytecode* perspective. How Java code, written in "elegant" object-oriented way, may be proved for correctness? How can it be optimized? How to write "elegant" objects and at the same time embrace and use existing solutions in Java ecosystem?
 
 Also, in particular, there are some significant conceptual differences between Elegant Objects and OO-atom which worth to be mentioned:
