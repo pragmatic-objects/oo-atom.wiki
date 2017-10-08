@@ -15,3 +15,4 @@ Second, OO-atom provides an alternate vision on solving mistake, related to `equ
 So, OO-atom takes idea of object identity, explained in "Elegant Objects" vol 1. sections 2.1, 2.2 as a basis for defining equality semantics between two Atoms. Two Atoms are equal if and only if they are instance of the same class and their fields are equal. Then, it generates these methods for each Atom during the classes instrumentation stage, so details of this comparison remain behind the scenes.
 
 #TODO: exceptions
+#TODO: tests and assertions
